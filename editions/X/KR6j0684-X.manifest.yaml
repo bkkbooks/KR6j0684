@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0684_000-X.yaml, hash: 'sha256:c9d0955ff9eccd2a1f58e4a48f9b34cb55679b9a9b14f5eef0bd0641b447497d'}
+  - {seq: 0, filename: KR6j0684_000-X.yaml, hash: 'sha256:73207b093584626cbab1af9cc0c69213768a5e3a9088d3398a163203f656e841'}
   - {seq: 1, filename: KR6j0684_001-X.yaml, hash: 'sha256:f0e6598ae039c03b1b1f5f2b6b942f5c07ce4a3b45b7c41965299e56f397571c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0684_000-X.markers.yaml, hash: 'sha256:88256b20abe9c093542becb578edb2e4da5816ebbf98a64accd73cb0e2f0f502'}
+  - {seq: 0, role: markers, filename: assets/KR6j0684_000-X.markers.yaml, hash: 'sha256:a5744466e82ca9edcfb18e0a04f4750c8735e592b1c40854a0eac3ae88c1f881'}
   - {seq: 1, role: markers, filename: assets/KR6j0684_001-X.markers.yaml, hash: 'sha256:f9b5e0407d404d053e48562072738272ea72ca70666c362cf9a6bd5778cdf070'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0684_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 276-A 楞嚴摸象記引
@@ -335,4 +335,4 @@ table_of_contents:
   label: 永嘉集
   type: mulu
   level: 1
-hash: sha256:c1623a23561cafa2059e8856c18a8545072e472d64dddc9394612350c9b7c5a8
+hash: sha256:394118569ec131a78b035ed188a3a432b47eb9dc4808d9da58c80dde0cd6f89b

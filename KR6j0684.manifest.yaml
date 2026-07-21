@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0684_000.yaml, hash: 'sha256:128687b357fd92c9e345e26dfa1c1346e1681025cf96ce14a5ef637ef1062a43'}
+  - {seq: 0, filename: KR6j0684_000.yaml, hash: 'sha256:427b189fe8dd6307ac4e748e6b76a23fbd1b8cd39eb18ef25b358d23ee9a7b83'}
   - {seq: 1, filename: KR6j0684_001.yaml, hash: 'sha256:569e15dc8df92d0a90ad670b95af297f4d3bcfc25dee9105d4c64aef0cf61e27'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0684_000.markers.yaml, hash: 'sha256:97aa896c8a28c70c6fde11a04c4892ffd685a3c2be31f073d81a282b1f0f9075'}
+  - {seq: 0, role: markers, filename: assets/KR6j0684_000.markers.yaml, hash: 'sha256:a00611c4aa28b764a9a9dce2f58483e55ead2de22d9369819727f36d582be72c'}
   - {seq: 1, role: markers, filename: assets/KR6j0684_001.markers.yaml, hash: 'sha256:dd2bbad7468929d442913a1a7d2b526cadea251061d77adfed34f3e2c4ff0b17'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0684_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 276-A 楞嚴摸象記引
@@ -337,7 +337,7 @@ table_of_contents:
   label: 永嘉集
   type: mulu
   level: 1
-hash: sha256:83407dffd7e1ee88a5ed5f9632424c03322e1b0c89dfd1064b0e6d3cc751e68a
+hash: sha256:4d1be69f361ad66576761df17d4db99200f2de07fb0b4f5eb304deb079b75aa3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
